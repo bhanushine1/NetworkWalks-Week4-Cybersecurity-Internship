@@ -1,63 +1,177 @@
-NETWORKWALKS
- 
-NetworkWalks Cybersecurity Internship — Week 4: Web Security Assessment
 
-![Status](https://img.shields.io/badge/status-completed-brightgreen)
-![Type](https://img.shields.io/badge/assessment-black--box%20web%20security-blue)
+# 🔐 NetworkWalks – Week 4 Cybersecurity Internship
 
-## Overview
+## Penetration Testing & Vulnerability Assessment
 
-This repository documents the structure, methodology, and process I followed during
-Week 4 of my cybersecurity internship at **NetworkWalks**: a black-box web security
-assessment exercise carried out under a defined project brief, scope, and rules of
-engagement.
+![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-blue)
+![Project](https://img.shields.io/badge/Project-Penetration%20Testing-green)
+![Internship](https://img.shields.io/badge/Internship-NetworkWalks-orange)
 
-> **Note on scope of this repo:** In line with the project's safe-handling
-> requirements and standard responsible-disclosure practice, this public repository
-> contains the **process, methodology, and learning outcomes only**. The client
-> name, target domain, raw screenshots, and any technical evidence are kept in a
-> private submission reviewed directly with my internship supervisor, and are not
-> published here until (a) the supervisor has signed off and (b) any applicable
-> remediation has taken place with the client.
+---
 
-## What this project covers
+## 👩‍💻 Project Information
 
-- Understanding the stages of an authorized black-box web assessment
-- Working within a defined scope and rules of engagement
-- Structuring and redacting evidence for a professional report
-- Applying a consistent severity/risk-rating framework
-- Writing remediation guidance mapped to OWASP-style web security practices
+| Details | Description |
+|---|---|
+| Student Name | Bhanu Sri Sandhya Penagati |
+| Organisation | NetworkWalks |
+| Internship | Cybersecurity Internship |
+| Project | Penetration Testing & Vulnerability Assessment |
+| Client | Mediroza General Hospital |
+| Week | Week 4 |
+| Project Duration | 5 Days |
+| Testing Type | Black-box Penetration Testing |
 
-## Milestones
+---
 
-| Milestone | Focus | Status |
-|---|---|---|
-| M1 — Initial Access | Exposed entry points, authentication & input-handling review | ✅ Completed |
-| M2 — Data Protection Analysis | Protection applied to supplied/retrieved files | ✅ Completed |
-| M3 — Further Exposure Review | Review of potential additional data exposure | ✅ Completed |
-| M4 — Final Report | Scope, methodology, findings, risk ratings, recommendations | ✅ Completed |
+## 📌 Project Overview
 
-See [`docs/methodology.md`](docs/methodology.md) for the full methodology and
-[`docs/risk-rating-framework.md`](docs/risk-rating-framework.md) for how findings
-are rated.
+This repository documents my Week 4 cybersecurity internship project at NetworkWalks.
 
-## Responsible disclosure
+The project focuses on conducting a controlled and authorised black-box penetration testing and vulnerability assessment exercise for Mediroza General Hospital.
 
-This project follows a safe-handling and responsible-disclosure policy:
+The main objective is to understand security assessment methodologies, analyse document encryption, review potential information exposure, maintain evidence, and prepare a professional penetration testing report.
 
-- No patient, employee, shareholder, or credential data is published.
-- No exploit details, target domains, or proof-of-concept material for an
-  unremediated issue are published.
-- All findings are reviewed by the internship supervisor before any wider sharing,
-  consistent with the internship's own rules of engagement.
+---
 
-## Skills demonstrated
+## 🎯 Project Objectives
 
-`Web Application Security` · `OWASP Top 10` · `Burp Suite / manual testing concepts`
-· `Evidence handling & redaction` · `Risk rating & reporting` · `Responsible disclosure`
+- Understand black-box penetration testing.
+- Assess exposed application entry points within the authorised scope.
+- Analyse the security of provided PDF documents.
+- Examine PDF encryption and access protection.
+- Review evidence for potential data exposure.
+- Identify and document security risks.
+- Prepare security recommendations and remediation steps.
 
-## License
+---
 
-See [`LICENSE`](LICENSE). Documentation content only — no proprietary or
-client-identifying material is included in this repository.
+## 🚀 Project Milestones
 
+### M1 – Initial Access Assessment
+
+- Review the target application's structure.
+- Identify exposed entry points within the authorised scope.
+- Analyse application security observations.
+- Document assessment evidence.
+
+### M2 – Document Encryption Analysis
+
+- Analyse the three provided PDF files.
+- Examine their encryption mechanisms.
+- Review document access protection.
+- Document the analysis results.
+
+### M3 – Further Exposure Review
+
+- Review previously collected evidence.
+- Examine relevant file properties and metadata.
+- Document potential information exposure.
+- Prepare a readable summary of findings.
+
+### M4 – Penetration Testing Report
+
+Prepare a professional penetration testing report containing:
+
+1. Executive Summary
+2. Scope and Methodology
+3. Findings and Supporting Evidence
+4. Risk Ratings
+5. Recommendations and Remediation
+
+---
+
+## 🛠️ Tools & Technologies
+
+- Kali Linux
+- Linux Command Line
+- PDF Analysis Utilities
+- Security Assessment Tools
+- Evidence Documentation
+- Technical Reporting
+
+*The final tool list should reflect the tools actually used.*
+
+---
+
+## 📂 Project Structure
+
+```text
+NetworkWalks-Week4-Penetration-Testing/
+│
+├── README.md
+│
+├── documentation/
+│   ├── project-overview.md
+│   └── methodology.md
+│
+├── screenshots/
+│   └── assessment-evidence/
+│
+├── analysis/
+│   └── pdf-analysis-summary.md
+│
+├── reports/
+│   └── penetration-testing-report.pdf
+│
+└── recommendations/
+    └── security-recommendations.md
+```
+
+---
+
+## 📸 Project Evidence
+
+Screenshots and supporting documentation can be organised in the `screenshots/` directory.
+
+Evidence should demonstrate:
+
+- Assessment environment.
+- Document security analysis.
+- Relevant assessment observations.
+- Report preparation.
+
+No confidential information should be included.
+
+---
+
+## 📚 Learning Outcomes
+
+Through this project, I aim to develop practical knowledge of:
+
+- Penetration Testing Methodology
+- Vulnerability Assessment
+- PDF Security Analysis
+- Encryption Concepts
+- Evidence Collection
+- Risk Assessment
+- Security Documentation
+- Report Writing
+
+---
+
+## 🔒 Security Disclaimer
+
+This project is conducted for educational purposes as part of the NetworkWalks cybersecurity internship.
+
+Testing must remain within the explicitly authorised scope.
+
+This repository must not contain confidential patient records, personal information, credentials, or sensitive client data.
+
+---
+
+## 👩‍💻 Author
+
+**Bhanu Sri Sandhya Penagati**
+
+Cybersecurity Intern | NetworkWalks
+
+---
+
+## ⭐ Acknowledgement
+
+I would like to thank NetworkWalks for providing this learning opportunity to explore practical cybersecurity concepts and improve my understanding of penetration testing and vulnerability assessment.
+
+---
+
+### #CyberSecurity #NetworkWalks #PenetrationTesting #EthicalHacking #VulnerabilityAssessment
