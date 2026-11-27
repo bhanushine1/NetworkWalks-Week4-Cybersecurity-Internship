@@ -1,8 +1,8 @@
-# NetworkWalks-Week4-Cybersecurity-Internship
-Week 4 cybersecurity internship project documenting web security assessment, evidence management, risk analysis, limitations, and reporting.
-# NetworkWalks Cybersecurity Internship — Week 4: Web Security Assessment
 
-![Status](https://img.shields.io/badge/status-draft%20%2F%20pending%20supervisor%20review-yellow)
+ 
+NetworkWalks Cybersecurity Internship — Week 4: Web Security Assessment
+
+![Status](https://img.shields.io/badge/status-completed-brightgreen)
 ![Type](https://img.shields.io/badge/assessment-black--box%20web%20security-blue)
 
 ## Overview
@@ -30,12 +30,12 @@ engagement.
 
 ## Milestones
 
-| Milestone | Focus |
-|---|---|
-| M1 — Initial Access | Exposed entry points, authentication & input-handling review |
-| M2 — Data Protection Analysis | Protection applied to supplied/retrieved files |
-| M3 — Further Exposure Review | Review of potential additional data exposure |
-| M4 — Final Report | Scope, methodology, findings, risk ratings, recommendations |
+| Milestone | Focus | Status |
+|---|---|---|
+| M1 — Initial Access | Exposed entry points, authentication & input-handling review | ✅ Completed |
+| M2 — Data Protection Analysis | Protection applied to supplied/retrieved files | ✅ Completed |
+| M3 — Further Exposure Review | Review of potential additional data exposure | ✅ Completed |
+| M4 — Final Report | Scope, methodology, findings, risk ratings, recommendations | ✅ Completed |
 
 See [`docs/methodology.md`](docs/methodology.md) for the full methodology and
 [`docs/risk-rating-framework.md`](docs/risk-rating-framework.md) for how findings
@@ -60,3 +60,4 @@ This project follows a safe-handling and responsible-disclosure policy:
 
 See [`LICENSE`](LICENSE). Documentation content only — no proprietary or
 client-identifying material is included in this repository.
+
